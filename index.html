@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบเช็คสถิตินักเรียนรายวัน | Premium Attendance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <h1>ระบบเช็คสถิตินักเรียน</h1>
+                <input type="date" class="date-picker" id="currentDate">
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-label">นักเรียนทั้งหมด</span>
+                    <span class="stat-value" id="totalCount">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">มาเรียน</span>
+                    <span class="stat-value" style="color: var(--success);" id="presentCount">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">ขาดเรียน</span>
+                    <span class="stat-value" style="color: var(--danger);" id="absentCount">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">สาย</span>
+                    <span class="stat-value" style="color: var(--warning);" id="lateCount">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="controls">
+                <input type="text" id="search" placeholder="ค้นหาชื่อนักเรียน...">
+            </div>
+
+            <div class="student-list">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>นักเรียน</th>
+                            <th>สถานะการมาเรียน</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTableBody">
+                        <!-- Student rows will be injected here -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
